@@ -1,0 +1,75 @@
+{
+  "patients": [
+    {"iin": "850115300001", "full_name": "Ахметов Азамат Ахметович", "phone": "+7 701 111 22 33"},
+    {"iin": "920520400002", "full_name": "Оспанова Айгерим Сериковна", "phone": "+7 702 222 33 44"},
+    {"iin": "780303500003", "full_name": "Джаксыбеков Нурлан Серикович", "phone": "+7 705 333 44 55"},
+    {"iin": "960812600004", "full_name": "Темирова Гульнара Бекова", "phone": "+7 707 444 55 66"}
+  ],
+  "doctors": [
+    {
+      "username": "doc_terapevt",
+      "password": "docpassword123",
+      "first_name": "Алия",
+      "last_name": "Смагулова",
+      "specialty": "Терапевт"
+    },
+    {
+      "username": "doc_kardiolog",
+      "password": "docpassword123",
+      "first_name": "Берик",
+      "last_name": "Касымов",
+      "specialty": "Кардиолог"
+    }
+  ],
+  "appointments": [
+    {
+      "patient_iin": "850115300001",
+      "doctor_username": "doc_terapevt",
+      "date_time": "2026-05-13T09:00:00Z",
+      "status": "completed",
+      "notes": "Первичный осмотр. Жалобы на кашель."
+    },
+    {
+      "patient_iin": "920520400002",
+      "doctor_username": "doc_terapevt",
+      "date_time": "2026-05-14T10:30:00Z",
+      "status": "completed",
+      "notes": "Повторный визит."
+    },
+    {
+      "patient_iin": "780303500003",
+      "doctor_username": "doc_kardiolog",
+      "date_time": "2026-05-15T11:00:00Z",
+      "status": "pending",
+      "notes": "Боли в области груди."
+    },
+    {
+      "patient_iin": "960812600004",
+      "doctor_username": "doc_terapevt",
+      "date_time": "2026-05-16T09:00:00Z",
+      "status": "pending",
+      "notes": "Профилактический осмотр."
+    },
+    {
+      "patient_iin": "850115300001",
+      "doctor_username": "doc_kardiolog",
+      "date_time": "2026-05-17T14:00:00Z",
+      "status": "cancelled",
+      "notes": "Отменен пациентом."
+    },
+    {
+      "patient_iin": "920520400002",
+      "doctor_username": "doc_kardiolog",
+      "date_time": "2026-05-18T09:30:00Z",
+      "status": "completed",
+      "notes": "ЭКГ в норме."
+    },
+    {
+      "patient_iin": "780303500003",
+      "doctor_username": "doc_terapevt",
+      "date_time": "2026-05-19T10:00:00Z",
+      "status": "pending",
+      "notes": "Температура, першение в горле."
+    }
+  ]
+}
